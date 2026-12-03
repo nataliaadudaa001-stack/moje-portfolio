@@ -25,7 +25,7 @@ W tej sekcji będę umieszczać projekty, nad którymi pracuję.
 
 ## CV
 
-[Zobacz moje CV (PDF)] (CV.pdf)
+[Zobacz moje CV (PDF)](CV.pdf)
 
 ## Kontakt
 
