@@ -25,7 +25,7 @@ W tej sekcji będę umieszczać projekty, nad którymi pracuję.
 
 ## CV
 
-Moje CV jest dostępne w repozytorium.
+[Zobacz moje CV (PDF)] (CV.pdf)
 
 ## Kontakt
 
