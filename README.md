@@ -2,7 +2,7 @@
 
 Moje portfolio zawodowe – SQL, MySQL i analiza danych.
 
-Jestem osobą, która rozwija swoje zainteresowania w kierunku informatyki, baz danych i analizy danych.
+Jestem osobą, która poszerza wiedzę i umiejętności w zakresie informatyki, baz danych i analizy danych.
 
 ## O mnie
 
